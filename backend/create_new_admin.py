@@ -31,7 +31,7 @@ def create_new_admin():
     # New admin user details
     name = "Admin User"
     email = "admin@undergraduation.com"
-    password = "admin123"
+    password = input("Enter admin password: ")
     
     try:
         # Create user in Firebase Auth
